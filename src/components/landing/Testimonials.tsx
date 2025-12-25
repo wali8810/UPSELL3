@@ -5,17 +5,17 @@ const testimonials = [
   {
     image: imageData.testimonial1,
     text: "Ver tudo em vídeo facilitou imenso. Consegui aplicar logo no mesmo dia.",
-    name: "Ana P.",
+    name: "Laura S.",
   },
   {
     image: imageData.testimonial2,
     text: "As aulas são muito claras. Agora faço tudo com mais segurança e rapidez.",
-    name: "Mariana F.",
+    name: "Beatriz C.",
   },
     {
     image: imageData.testimonial3,
     text: "Simples, direto e prático. Parece que estamos numa aula presencial.",
-    name: "Sofia R.",
+    name: "Inês M.",
   },
 ];
 
