@@ -32,7 +32,7 @@ const whatYouGetItems = [
 ]
 
 export function ForWhom() {
-    const courseMockup = imageData.courseMockup;
+    const heroProduct = imageData.heroProduct;
 
     return (
         <>
@@ -47,12 +47,12 @@ export function ForWhom() {
                 <div className="mt-6 flex justify-center">
                     <div className="w-full max-w-lg">
                         <Image
-                            src={courseMockup.src}
-                            alt={courseMockup.alt}
-                            width={courseMockup.width}
-                            height={courseMockup.height}
+                            src={heroProduct.src}
+                            alt={heroProduct.alt}
+                            width={heroProduct.width}
+                            height={heroProduct.height}
                             className="w-full h-auto mx-auto"
-                            data-ai-hint={courseMockup.hint}
+                            data-ai-hint={heroProduct.hint}
                             priority
                         />
                     </div>
