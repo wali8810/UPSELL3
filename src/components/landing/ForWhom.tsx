@@ -45,7 +45,7 @@ export function ForWhom() {
                 Transforme o que acabou de adquirir numa fonte ainda maior de resultados. Adicione agora o acesso às <strong>VÍDEO-AULAS EXCLUSIVAS</strong>, onde mostro o <strong>processo completo, passo a passo</strong>, de forma <strong>prática e direta</strong>.
                 </p>
                 <div className="mt-6 flex justify-center">
-                    <div className="w-full max-w-lg">
+                    <div className="w-full max-w-xl">
                         <Image
                             src={heroProduct.src}
                             alt={heroProduct.alt}
