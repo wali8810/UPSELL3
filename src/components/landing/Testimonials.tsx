@@ -4,18 +4,18 @@ import imageData from '@/app/lib/placeholder-images.json';
 const testimonials = [
   {
     image: imageData.testimonial1,
-    text: "Estas artes pouparam-me imenso tempo. Agora tenho sempre opções prontas para mostrar às clientes.",
-    name: "Catarina S.",
+    text: "Ver tudo em vídeo facilitou imenso. Consegui aplicar logo no mesmo dia.",
+    name: "Ana P.",
   },
   {
     image: imageData.testimonial2,
-    text: "Consegui aumentar o valor das encomendas só por ter mais variedade de estampas.",
-    name: "Beatriz L.",
+    text: "As aulas são muito claras. Agora faço tudo com mais segurança e rapidez.",
+    name: "Mariana F.",
   },
     {
     image: imageData.testimonial3,
-    text: "Prático, organizado e muito profissional. Recomendo mesmo.",
-    name: "Marta G.",
+    text: "Simples, direto e prático. Parece que estamos numa aula presencial.",
+    name: "Sofia R.",
   },
 ];
 

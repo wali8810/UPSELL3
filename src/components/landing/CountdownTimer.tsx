@@ -50,7 +50,7 @@ export function CountdownTimer() {
   return (
     <div className="bg-black text-white text-center py-2">
       <p className="text-sm uppercase font-bold">
-        Oferta especial <span className="underline">disponível apenas nesta página</span>. Se sair agora, não terá acesso novamente a este valor promocional.
+        Oferta especial <span className="underline">disponível apenas nesta página</span>. Se sair agora, não terá acesso novamente a este valor.
       </p>
       {timeLeft > 0 ? (
         <div className="mt-2 flex items-center justify-center gap-2">

@@ -15,9 +15,11 @@ import Autoplay from "embla-carousel-autoplay"
 const creations = [
   {
     image: imageData.creation1,
+    alt: 'Caixa de luxo elegante',
   },
   {
     image: imageData.creation2,
+    alt: 'Caixa personalizada para evento',
   },
 ];
 
@@ -31,10 +33,10 @@ export function WhatYouWillMake() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold uppercase tracking-tighter leading-tight mb-2 text-black font-montserrat">
-            <span role="img" aria-label="pointing finger">👉</span> Mais criatividade, menos esforço.
+            <span role="img" aria-label="pointing finger">👉</span> O Poder Criativo nas Suas Mãos
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-            Tenha sempre uma arte pronta para cada ocasião e surpreenda as suas clientes.
+            Veja como transformar materiais simples em peças bonitas, profissionais e lucrativas, seguindo cada passo em vídeo.
           </p>
         </div>
 
@@ -56,7 +58,7 @@ export function WhatYouWillMake() {
                       <div className="overflow-hidden rounded-lg shadow-lg">
                         <Image
                           src={creation.image.src}
-                          alt={creation.image.alt}
+                          alt={creation.alt}
                           width={creation.image.width}
                           height={creation.image.height}
                           className="w-full h-auto object-cover transform hover:scale-110 transition-transform duration-500"

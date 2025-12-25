@@ -6,7 +6,7 @@ import { Poppins, Montserrat } from 'next/font/google'
 
 export const metadata: Metadata = {
   title: '(1) A sua compra está quase pronta...',
-  description: 'Adicione o Pacote de Artes Extras e poupe horas de trabalho por um pagamento único de €14,90.',
+  description: 'Adicione as Vídeo-Aulas Exclusivas e acelere os seus resultados por um pagamento único de €14,90.',
 };
 
 const poppins = Poppins({

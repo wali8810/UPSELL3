@@ -2,20 +2,20 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqItems = [
   {
-    question: "As artes são digitais?",
-    answer: "Sim, o acesso é digital e imediato após a confirmação da compra."
+    question: "Quanto tempo demoro a aprender?",
+    answer: "As aulas são diretas ao ponto. Em poucas horas, terá o conhecimento necessário para começar a aplicar."
   },
   {
-    question: "Posso usar em vários trabalhos?",
-    answer: "Sim, o uso é ilimitado. Pode usar as artes em todos os seus projetos, quantas vezes quiser."
+    question: "Preciso de máquinas ou materiais caros?",
+    answer: "Não. As aulas mostram como criar peças incríveis com materiais simples e acessíveis."
   },
   {
-    question: "Funciona com o curso/método principal?",
-    answer: "Sim, este pacote foi criado para complementar perfeitamente o método que já adquiriu."
+    question: "E se eu não gostar das aulas?",
+    answer: "Tem 30 dias de garantia incondicional. Se não gostar, devolvemos o seu dinheiro."
   },
   {
     question: "O acesso é vitalício?",
-    answer: "Sim! Paga uma vez e tem acesso para sempre, incluindo todas as futuras atualizações do pacote."
+    answer: "Sim! Paga uma vez e tem acesso para sempre, incluindo todas as futuras atualizações."
   }
 ];
 

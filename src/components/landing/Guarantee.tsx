@@ -17,9 +17,9 @@ export function Guarantee() {
                     data-ai-hint={guaranteeSeal.hint}
                 />
                 <div className="text-center mt-8">
-                    <h3 className="text-3xl md:text-4xl font-extrabold text-destructive uppercase tracking-wide mb-2">Garantia Incondicional de 30 Dias</h3>
+                    <h3 className="text-3xl md:text-4xl font-extrabold text-destructive uppercase tracking-wide mb-2">A minha garantia pessoal Risco Zero!</h3>
                     <div className="max-w-2xl mx-auto text-muted-foreground text-lg">
-                        <p className="mb-4">Experimente o PACOTE DE ARTES EXTRAS sem risco. Se dentro de 30 dias sentir que este pack não facilitou o seu trabalho ou não trouxe mais resultados, devolvemos-lhe o valor total.</p>
+                        <p className="mb-4">Adicione as VÍDEO-AULAS EXCLUSIVAS ao seu pedido. Veja todo o conteúdo, aplique o que aprendeu e teste sem risco. Se dentro de 30 dias não sentir que este foi um excelente investimento de €14,90, devolvo-lhe cada cêntimo.</p>
                         <p className="font-bold">Sem perguntas. O risco é todo meu.</p>
                     </div>
                 </div>
@@ -34,7 +34,7 @@ export function Guarantee() {
             <div className="mb-4">
                 <a href="#plans" className="inline-block">
                   <Button size="lg" className="cta-button shadow-lg text-center h-auto whitespace-normal animate-pulse-green leading-tight text-lg md:text-xl py-3 px-6 md:py-4">
-                    SIM, QUERO O PACOTE DE ARTES EXTRAS POR APENAS €14,90
+                    SIM, EU QUERO O ACESSO ÀS VÍDEO-AULAS EXCLUSIVAS POR APENAS €14,90!
                   </Button>
                 </a>
             </div>

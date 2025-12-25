@@ -6,23 +6,28 @@ import imageData from '@/app/lib/placeholder-images.json';
 const whatYouGetItems = [
     {
         icon: "✅",
-        title: "Poupe horas",
-        description: "de criação com artes já prontas e organizadas por temas populares."
+        title: "APRENDER NA PRÁTICA",
+        description: "veja todo o processo em vídeo, do início ao fim"
     },
     {
         icon: "✅",
-        title: "Tenha mais variedade",
-        description: "para oferecer às suas clientes e aumentar o valor percebido dos seus produtos."
+        title: "EVITAR ERROS COMUNS",
+        description: "saiba exatamente o que fazer e o que não fazer"
     },
     {
         icon: "✅",
-        title: "Trabalhe com temas",
-        description: "que vendem o ano inteiro, de épocas festivas a nichos específicos."
+        title: "GANHAR CONFIANÇA",
+        description: "produza com mais segurança e rapidez"
     },
     {
         icon: "✅",
-        title: "Produza mais e lucre mais",
-        description: "com um fluxo de trabalho otimizado e personalização rápida para encomendas sob medida."
+        title: "OTIMIZAR TEMPO",
+        description: "menos tentativa e erro, mais resultados"
+    },
+    {
+        icon: "✅",
+        title: "APLICAR IMEDIATAMENTE",
+        description: "conteúdo direto ao ponto, sem enrolação"
     }
 ]
 
@@ -37,7 +42,7 @@ export function ForWhom() {
                   <span className="bg-green-500 text-white px-2 rounded">ESPERE! A SUA COMPRA ESTÁ INCOMPLETA.</span>
                 </h1>
                 <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90">
-                Leve o seu projeto para <strong>outro nível</strong> com o <strong>PACOTE DE ARTES EXTRAS</strong>. Um conjunto exclusivo de <strong>artes prontas para usar</strong>, organizadas por temas, criadas para <strong>facilitar a sua produção</strong>, <strong>poupar tempo</strong> e <strong>aumentar as suas vendas</strong>.
+                Transforme o que acabou de adquirir numa fonte ainda maior de resultados. Adicione agora o acesso às <strong>VÍDEO-AULAS EXCLUSIVAS</strong>, onde mostro o <strong>processo completo, passo a passo</strong>, de forma <strong>prática e direta</strong>.
                 </p>
                 <div className="mt-6 flex justify-center">
                     <div className="w-full max-w-lg">
@@ -55,7 +60,7 @@ export function ForWhom() {
                  <div className="mt-6">
                     <a href="#plans" className="inline-block">
                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white font-bold text-lg md:text-xl h-auto py-3 px-6 md:py-4 md:px-10 rounded-lg shadow-lg animate-pulse-green whitespace-normal text-center leading-tight">
-                            SIM! QUERO ADICIONAR O PACOTE DE ARTES EXTRAS AO MEU PEDIDO POR APENAS €17
+                           SIM! QUERO ADICIONAR AS VÍDEO-AULAS EXCLUSIVAS AO MEU PEDIDO POR APENAS €14,90!
                         </Button>
                     </a>
                 </div>
@@ -66,7 +71,7 @@ export function ForWhom() {
                 <div className="container mx-auto px-4">
                     <div className="max-w-4xl mx-auto text-center">
                         <h2 className="text-2xl md:text-3xl font-extrabold mb-8 uppercase tracking-wide">
-                           Isto é exatamente o que vai conseguir fazer nos próximos minutos com este pacote:
+                           Isto é exatamente o que vai conseguir fazer nos próximos dias (sem precisar de experiência, ateliê ou equipamentos caros):
                         </h2>
 
                         <div className="text-left space-y-6 mb-8 max-w-2xl mx-auto">

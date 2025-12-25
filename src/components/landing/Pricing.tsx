@@ -3,10 +3,9 @@ import Image from "next/image";
 import imageData from '@/app/lib/placeholder-images.json';
 
 const includedFeatures = [
-  "Pack completo de Artes Extras organizadas por temas",
-  "Conteúdo digital, acesso imediato",
-  "Compatível com os moldes do método",
-  "Uso ilimitado para os seus projetos",
+  "Acesso às VÍDEO-AULAS EXCLUSIVAS",
+  "Conteúdo prático e passo a passo",
+  "Acesso vitalício e imediato",
   "Garantia Incondicional de 30 Dias"
 ];
 
@@ -30,7 +29,7 @@ export function Pricing() {
       <div className="container mx-auto px-4">
         <div className="max-w-2xl mx-auto bg-white text-black rounded-2xl shadow-2xl border-4 border-yellow-400 p-6 md:p-8 w-full animate-pulse-yellow">
             <div className="text-center mb-6">
-                <h2 className="text-2xl md:text-3xl font-extrabold uppercase tracking-wide text-black">O Que Leva Neste Pacote Exclusivo:</h2>
+                <h2 className="text-2xl md:text-3xl font-extrabold uppercase tracking-wide text-black">O Que Leva Nesta Oferta Exclusiva:</h2>
             </div>
 
             <div className="flex justify-center">
@@ -53,7 +52,7 @@ export function Pricing() {
             </ul>
 
             <div className="text-center my-6">
-              <p className="text-red-500 line-through text-xl">Valor Normal: €29,90</p>
+              <p className="text-red-500 line-through text-xl">Valor Total: €29,90</p>
               <p className="uppercase font-bold text-black text-md mt-2">O SEU PREÇO HOJE: APENAS</p>
               <p className="text-6xl md:text-7xl font-extrabold text-green-500 animate-gentle-pulse">
                   €14,90
