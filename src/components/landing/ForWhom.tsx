@@ -36,16 +36,16 @@ export function ForWhom() {
 
     return (
         <>
-            <section className="relative w-full pb-10 overflow-hidden text-white pt-12 md:pt-16 bg-gradient-to-br from-pink-500 via-red-500 to-orange-500">
+            <section className="relative w-full pb-10 overflow-hidden text-white pt-8 md:pt-12 bg-gradient-to-br from-pink-500 via-red-500 to-orange-500">
               <div className="relative container mx-auto px-4 text-center z-10">
                 <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tighter text-white font-montserrat" style={{ letterSpacing: '-0.9px', lineHeight: '1.1' }}>
                   <span className="bg-green-500 text-white px-2 rounded">ESPERE! A SUA COMPRA ESTÁ INCOMPLETA.</span>
                 </h1>
                 <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90">
-                Transforme o que acabou de adquirir numa fonte ainda maior de resultados. Adicione agora o acesso às <strong>VÍDEO-AULAS EXCLUSIVAS</strong>, onde mostro o <strong>processo completo, passo a passo</strong>, de forma <strong>prática e direta</strong>.
+                  Transforme o que acabou de adquirir numa fonte ainda maior de resultados. Adicione agora o acesso às <strong>VÍDEO-AULAS EXCLUSIVAS</strong>, onde mostro o <strong>processo completo, passo a passo</strong>, de forma <strong>prática e direta</strong>.
                 </p>
                 <div className="mt-6 flex justify-center">
-                    <div className="w-full max-w-xl">
+                    <div className="w-full max-w-3xl">
                         <Image
                             src={heroProduct.src}
                             alt={heroProduct.alt}
